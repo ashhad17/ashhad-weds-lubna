@@ -952,7 +952,7 @@ $$(".nikah-dua").forEach(el => { el.innerHTML = el.textContent.trim().split(/\s+
 const place = encodeURIComponent(INV.walima.venue + ", " + INV.walima.address);
 $("#loc").href = "https://www.google.com/maps/search/?api=1&query=" + place;
 $("#rsvp-btn").href = "https://wa.me/" + INV.whatsapp.replace(/\D/g, "") + "?text=" +
-  encodeURIComponent(`Assalamu Alaikum! I would love to attend the Valima / Reception celebration of ${names} on ${INV.walima.date}. Looking forward to celebrating with you!`);
+  encodeURIComponent(`I would love to attend the Valima / Reception celebration of ${names} on ${INV.walima.date}. Looking forward to celebrating with you!`);
 $("#gcal").href = "https://calendar.google.com/calendar/render?" + new URLSearchParams({
   action: "TEMPLATE", text: "Valima of " + names, dates: compact(walimaDate) + "/" + compact(walimaEnd),
   details: "With the blessings of Allah and our families, we invite you to celebrate our Valima.",
